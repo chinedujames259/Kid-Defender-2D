@@ -1,0 +1,4 @@
+repository "Kid Defender 2D/Kid Defender 2D@11270444675189@cloud"
+  path "/"
+    br "/main"
+    co "/main"
